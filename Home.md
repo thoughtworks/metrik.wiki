@@ -1,7 +1,7 @@
 Welcome to the metrik wiki!
 
 ## What is "four key metrics"?
-Four key metrics was firstly introduced in [State of DevOps report](https://www.devops-research.com/research.html) in 2014 and marked as ADOPT by [ThoughtWorks Tech Radar`](https://www.thoughtworks.com/radar/techniques/four-key-metrics) in 2019. These metrics could be used to measure the software delivery performance, which are: 
+Four key metrics was firstly introduced in [State of DevOps report](https://www.devops-research.com/research.html) in 2014 and marked as ADOPT by [ThoughtWorks Tech Radar](https://www.thoughtworks.com/radar/techniques/four-key-metrics) in 2019. These metrics could be used to measure the software delivery performance, which are: 
 * Deployment frequency: The number of successful deployments to target environment under the given date range.
 * Lead time for changes: The average amount of time it takes to go from code commit to code running in target environment under the given date range.
 * Change failure rate: The percentage of deployment failures in target environment under the given date range.
