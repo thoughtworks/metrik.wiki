@@ -12,3 +12,6 @@ Four key metrics was firstly introduced in [State of DevOps report](https://www.
 By using Metrik, one could easily measure their delivery performance, hence get some insights in terms of how well they perform, and direction for improvement.
 
 
+> The one page description
+<img src="image/metrik_one_page.png" alt="metrik one page" width="800px" />
+
