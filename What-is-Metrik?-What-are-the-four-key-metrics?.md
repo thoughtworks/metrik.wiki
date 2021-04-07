@@ -4,7 +4,7 @@ Four key metrics was firstly introduced in [State of DevOps report](https://www.
 * Change failure rate: The percentage of deployment failures in target environment under the given date range.
 * Meantime to restore service: The average amount of time it takes to restore from deployment failures in target environment under the given date range.
 
-**Metrik is an automation tool that pulls data out of CD pipelines and analysis the four key metrics trends for delivery teams.**
+## Metrik is an automation tool that pulls data out of CD pipelines and analysis the four key metrics trends for delivery teams.
 
 <img src="image/metrik_highlights.png" alt="metrik highlights" width="800px" />
 
