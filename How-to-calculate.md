@@ -52,10 +52,14 @@ Therefore: DF = 4
 ## FAQ
 
 Q: Should we include failure deployments when calculating DF?
-A: No. DF is supposed to measure the frequency we ship value to the target environments. A failure deployment does not ship value to the target environments hence should not be considered.
+
+> A: No. DF is supposed to measure the frequency we ship value to the target environments. A failure deployment does not ship value to the target environments hence should not be considered.
+
+
 
 Q: Should we include "empty builds" (i.e. the builds which include no new commits) when calculating DF?
-A: No. Empty builds need to be excluded.
+
+> A: No. Empty builds need to be excluded.
 
 
 
@@ -90,10 +94,14 @@ MLT = ((dt#1 - ct#2) + (dt#1 - ct#3) + (dt#1 - ct#4) + (dt#1 - ct#5) + (dt#2 - c
 ## FAQ
 
 Q: Is there a better way to calculate MLT instead of calculate the mean value of multiple deployments? Shouldn't we consider the weight of different deployments due to the various batch size?
-A: Correct. Batch size need to be considered. Refer to the latest algorithm to see how it works in our system.
+
+> A: Correct. Batch size need to be considered. Refer to the latest algorithm to see how it works in our system.
+
+
 
 Q: How should we compute "delayed deployments"? Does "delayed deployments" result in negative impact to the MLT value?
-A: When compute MLT value, commits are selected to base on the time range in which the deployment occurs instead of the build trigger.i.e. When deployment occurs, compute its lead time. Otherwise, no.
+
+> A: When compute MLT value, commits are selected to base on the time range in which the deployment occurs instead of the build trigger.i.e. When deployment occurs, compute its lead time. Otherwise, no.
 
 
 
@@ -136,10 +144,14 @@ CFR = 2/6 = 33.33%
 ## FAQ
 
 Q: Is an "aborted build" a failure build? Should it be included in CFR?
-A: No. Since for each failure we would also want to calculate its *mean time to restore* value. An aborted build doesn't necessarily result in a failure to which the team wants to apply a fix.
+
+> A: No. Since for each failure we would also want to calculate its *mean time to restore* value. An aborted build doesn't necessarily result in a failure to which the team wants to apply a fix.
+
+
 
 Q: When calculating CFR, except for the failure execution to the target environment, should we also calculate the ones failed at preceding stages? For example, failed at build stage.
-A: No. Because it doesn't sound reasonable for counting an execution as failure when it did not even attempt to deploy to the target environment. On the other hand, technically it is also cumbersome to identify the order of different stages.
+
+> A: No. Because it doesn't sound reasonable for counting an execution as failure when it did not even attempt to deploy to the target environment. On the other hand, technically it is also cumbersome to identify the order of different stages.
 
 # Meantime to restore service
 
@@ -182,4 +194,5 @@ MTTR = ( TTR0 + TTR1 ) / 2 = x hours
 ## FAQ
 
 Q: For consecutive failures, do we measure the TTR time for all of them, or the first failure only?
-A: For consecutive failures, we measure the TTR value for first failure only.
+
+> A: For consecutive failures, we measure the TTR value for first failure only.
