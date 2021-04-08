@@ -10,7 +10,7 @@
   * [Definition in Metrik](#definition-in-metrik-2)
   * [Algorithm](#algorithm-2)
   * [FAQ](#faq-2)
-- [Mean time to restore service](#mean-time-to-restore-service)
+- [Meantime to restore service](#meantime-to-restore-service)
   * [Definition in Metrik](#definition-in-metrik-3)
   * [Algorithm](#algorithm-3)
   * [FAQ](#faq-3)
@@ -37,7 +37,7 @@ Please note although the name is "frequency", we count the times only, because t
 DF = number of successful deployments to target environment under the given date range
 ```
 
-<img src="image/metric_pipeline_example_for_deployment_frequency.png" alt="metrik pipeline example" width="800px"/>
+![](image/metric_pipeline_example_for_df.png)
 
 Let's assume we have a pipeline like above, the larger the build number, the newer it is. Each row represents a build record, and each column represents a stage.
 
@@ -48,8 +48,6 @@ Successful deployment = D1, D2, D3, D4
 
 Therefore: DF = 4
 ```
-
-
 
 ## FAQ
 
@@ -79,9 +77,9 @@ More details:
 
 ![](image/metric_pipeline_example_for_mlt.png)
 
-ct(n): The time in which the commit #n happens
-dt(n): Time of the success deployment #n
-LT(d#n): Lead time of deployment #n
+- ct(n): The time in which the commit #n happens
+- dt(n): Time of the success deployment #n
+- LT(d#n): Lead time of deployment #n
 
 ```
 MLT = ((dt#1 - ct#2) + (dt#1 - ct#3) + (dt#1 - ct#4) + (dt#1 - ct#5) + (dt#2 - ct#6)) / 5 = x (hours)
@@ -109,7 +107,7 @@ Change failure rate(CFR): The percentage of **deployment failures** in **the tar
 
 More details:
 
-- Deployment failure: A failed record in given target stage. 
+- Deployment failure: A failed record in given target stage.
 - Target environment: The name of a stage which users want to measure.
 - Date range: A time period which users want to measure.
 
@@ -121,9 +119,7 @@ More details:
 CFR = number of failed deployments to target environment under the given date range / total deployments to target environment under the given date range
 ```
 
-
-
-<img src="image/metric_pipeline_example_for_change_failure_rate.png" alt="metrik pipeline example" width="800px"/>
+![](image/metric_pipeline_example_for_cfr.png)
 
 Let's assume we have a pipeline like above, the larger the build number, the newer it is. Each row represents a build record, and each column represents  a stage.
 
@@ -145,7 +141,7 @@ A: No. Since for each failure we would also want to calculate its *mean time to 
 Q: When calculating CFR, except for the failure execution to the target environment, should we also calculate the ones failed at preceding stages? For example, failed at build stage.
 A: No. Because it doesn't sound reasonable for counting an execution as failure when it did not even attempt to deploy to the target environment. On the other hand, technically it is also cumbersome to identify the order of different stages.
 
-# Mean time to restore service
+# Meantime to restore service
 
 ## Definition in Metrik
 
@@ -167,7 +163,7 @@ More details:
 MTTR = total restore time / failed build count
 ```
 
-<img src="image/metric_pipeline_example_for_deployment_frequency.png" alt="metrik pipeline example" width="800px"/>
+![](image/metric_pipeline_example_for_mttr.png)
 
 Let's assume we have a pipeline like above, the larger the build number, the newer it is. Each row represents a build record, and each column represents a stage.
 
