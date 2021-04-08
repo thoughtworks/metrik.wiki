@@ -190,7 +190,7 @@ F0 time to restore, TTR0 = D2 - F0
 F1 time to restore, TTR1 = D4 - F1
 F2 time to restore, TTR2 = (omit since F1 not yet fixed)
 
-MTTR = ( TTR0 + TTR1 ) / 2 = x hours
+MTTR = ( TTR0 + TTR1 ) / 2
 ```
 
 
