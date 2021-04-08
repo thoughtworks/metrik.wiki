@@ -142,6 +142,10 @@ CFR = 2/6 = 33.33%
 
 
 ## FAQ
+Q: What if the deployment was successful, but some failure happened after the deployment?
+> A: For errors that happened after the deployment, it's difficult to determine if the error was introduced by released code or some other reasons, e.g. infrastructure failure, previous bug, etc. Therefore, for this kind of case, some manual work will be needed.
+In this stage, we want to use as little manual work as possible, so we've chosen pipeline as the only data source. But in the future, in order to make the statistic more accurate, some user input or JIRA/GitHub issue integration could be considered.
+
 
 Q: Is an "aborted build" a failure build? Should it be included in CFR?
 
