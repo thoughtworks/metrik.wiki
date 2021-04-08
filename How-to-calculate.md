@@ -23,7 +23,7 @@
 
 Deployment frequency(DF): The number of **successful deployments** to **target environment** under the given **date range.**
 
-Now let's tear it down:
+Now let's tear it apart:
 
 - Successful deployment: A successful record in given target stage. Note the build itself could be failed, but as long as the stage is successful, it's a successful deployment.
 - Target environment: The name of a stage which users want to measure.
