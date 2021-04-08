@@ -7,7 +7,7 @@ Q: Why do you synchronize execution history to local? Will this become a securit
 
 
 ## Computing four metrics
-### How do we compute DF(Deployment Frequency):
+### How to compute DF(Deployment Frequency):
 
 Q: Do you include failure deployments when calculating DF?
 > A: No. DF is supposed to reflect the frequency we ship value to the target environments. A failure deployment does not ship any change to the target environments hence should not be included.
@@ -16,7 +16,7 @@ Q: Do you include "empty builds" (i.e. the builds which include no new commits) 
 > A: Guess a better approach is including the empty builds when calculating DF, but ignore its Lead Time.
 
 
-## How do we compute MLT, Mean Lead Time for Changes:
+### How to compute MLT, Mean Lead Time for Changes:
 
 Q: Is there a better way to calculate MLT instead of calculate the mean value of multiple deployments? Shouldn't we consider the weight of different deployments due to the various batch size?
 > A: Correct. Batch size need to be considered. Refer to the latest algorithm to see how it works in our system.
@@ -29,7 +29,7 @@ There's one special case though - imagine we have two deployments, where the dep
 <img src="image/calculate_MLT_for_selected_time_range.png" alt="calculate_MLT_for_selected_time_range" width="400px" />
 
 
-### How do we compute CFR, Change Failure Rate:
+### How to compute CFR, Change Failure Rate:
 Q: How do you classify or deem a failure from the CI? A build failure? A deployment failure? Or .... how do you know the actual deployed release failed to deliver value?
 > 
 
@@ -41,7 +41,7 @@ Q: When calculating CFR, except for the failure execution to target environment,
 Because it doesn't sound reasonable for counting an execution as failure when it did not even attempt to deploy to the target environment.  On the other hand, technically it is also cumbersome to identify the order of different stages.
 
 
-### How do we compute MTTR, Mean Time to Restore Service:
+### How to compute MTTR, Mean Time to Restore Service:
 
 Q: For consecutive failures, do we measure the TTR time for all of them, or the first failure only?
 > A: For consecutive failures, we measure the TTR value for first failure only.
