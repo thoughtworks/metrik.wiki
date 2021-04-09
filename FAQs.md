@@ -53,8 +53,8 @@ Q: Is "an aborted build" a failure build? Should it be included in CFR?
 
 Q: When calculating CFR, except for the failure execution of selected stage/workflow, should we also calculate the ones failed at preceding stages? For example, failed at build stage.
 
-> A: No.  
-> Because it doesn't sound reasonable for counting an execution as failure when it did not even attempt to deploy to the target environment.  On the other hand, technically it is also cumbersome to identify the order of different stages.
+> A: No. Errors occur in different stages can be visualized separately based on the stages user selects in chart filters
+
 
 
 ### How to compute MTTR, Mean Time to Restore Service:
